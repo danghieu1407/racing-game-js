@@ -1,0 +1,93 @@
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #87ceeb;
+}
+
+canvas {
+  display: block;
+}
+
+.editor-panel {
+  position: fixed;
+
+  top: 20px;
+  left: 20px;
+
+  width: 220px;
+
+  padding: 20px;
+
+  background: rgba(20, 20, 20, 0.92);
+
+  color: white;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 10px 30px
+    rgba(0, 0, 0, 0.3);
+
+  user-select: none;
+}
+
+.editor-panel h2 {
+  margin: 0 0 20px;
+}
+
+.editor-panel label {
+  display: block;
+
+  margin-bottom: 20px;
+}
+
+.editor-panel input {
+  width: 100%;
+
+  margin-top: 8px;
+}
+
+.editor-panel button {
+  width: 100%;
+
+  padding: 10px;
+
+  margin-bottom: 8px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.editor-panel button:hover {
+  opacity: 0.8;
+}
+
+.status {
+  margin-bottom: 20px;
+
+  font-size: 14px;
+}
+
+.help {
+  margin-top: 20px;
+
+  font-size: 13px;
+
+  opacity: 0.8;
+}
+
+.help p {
+  margin: 7px 0;
+}
